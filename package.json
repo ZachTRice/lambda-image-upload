@@ -1,0 +1,54 @@
+{
+  "name": "@zachtrice/lambda-image-upload",
+  "version": "0.1.0",
+  "description": "Parse a multipart image upload in an AWS Lambda (API Gateway), transform it with sharp, and store it to S3. Small, composable, dependency-light helpers.",
+  "keywords": [
+    "aws",
+    "lambda",
+    "s3",
+    "sharp",
+    "image",
+    "upload",
+    "multipart",
+    "busboy",
+    "api-gateway",
+    "serverless",
+    "webp"
+  ],
+  "author": "ZachTRice <zachtrice@gmail.com> (https://zachtrice.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZachTRice/lambda-image-upload.git"
+  },
+  "homepage": "https://github.com/ZachTRice/lambda-image-upload#readme",
+  "bugs": {
+    "url": "https://github.com/ZachTRice/lambda-image-upload/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "commonjs",
+  "main": "src/index.js",
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "sharp": "^0.34.0"
+  },
+  "peerDependencies": {
+    "@aws-sdk/client-s3": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@aws-sdk/client-s3": {
+      "optional": true
+    }
+  }
+}
