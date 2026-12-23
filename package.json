@@ -1,6 +1,6 @@
 {
   "name": "@zachtrice/lambda-image-upload",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Parse a multipart image upload in an AWS Lambda (API Gateway), transform it with sharp, and store it to S3. Small, composable, dependency-light helpers.",
   "keywords": [
     "aws",
